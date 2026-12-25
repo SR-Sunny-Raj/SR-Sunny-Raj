@@ -48,12 +48,12 @@
   
 </p>
 <br>
-<p align="center">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=SR-Sunny-Raj&label=Visitors%20&color=0e75b6&style=plastic" alt="SR-Sunny-Raj" />
 </p>
 <!-- <img src="https://github.com/KKhushhalR2405/Bio/blob/master/border.gif" width="1100px" height="10px"></h2> -->
 <!-- <img src="https://i.imgur.com/4M7IWwP.gif" width="1100px" height="2px"></h2> -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
+<img src="./assets/divider.svg" width="100%" alt="divider" />
 
 <!-- #### 🛠️ Technologies & Tools :- -->
 <h4> 🛠️ 𝑇𝑒𝑐ℎ𝑛𝑜𝑙𝑜𝑔𝑖𝑒𝑠 & 𝑇𝑜𝑜𝑙𝑠 :- </h4>
@@ -80,7 +80,7 @@
 <br>
 <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/bubbles/512/react.png" alt="react" width="40" height="40"/> </a>
 <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/external-tal-revivo-tritone-tal-revivo/512/external-nodejs-is-an-open-source-cross-platform-javascript-run-time-environment-logo-tritone-tal-revivo.png" alt="nodejs" width="38" height="38"/> </a>
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/color/512/express-js.png" alt="express" width="40" height="40"/> </a>
+<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a>
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="38" height="38"/> </a>
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://cdn-icons-png.flaticon.com/512/1199/1199128.png" alt="mysql" width="40" height="40"/> </a>
 <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/external-tal-revivo-tritone-tal-revivo/512/external-mongodb-a-cross-platform-document-oriented-database-program-logo-tritone-tal-revivo.png" alt="mongodb" width="38" height="38"/> </a>
