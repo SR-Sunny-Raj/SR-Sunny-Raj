@@ -1,33 +1,49 @@
 [![@mr_c0d3r's Holopin board](https://holopin.me/mr_c0d3r)](https://holopin.io/@mr_c0d3r)
+
 <h2> 𝐻𝑒𝑦 𝑡ℎ𝑒𝑟𝑒 <img src="https://media.giphy.com/media/QX1OLGwOdE2X5kjn9w/giphy.gif" height="60" width="40"></h2>
 <!-- <h3 style=font-family: 'Fuzzy Bubbles', cursive;>𝐼'𝑚 𝑆𝑢𝑛𝑛𝑦 𝑅𝑎𝑗!<img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h3> -->
 <!-- <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"> -->
 
 <!-- [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=𝐼'𝑚+𝑆𝑢𝑛𝑛𝑦+𝑅𝑎𝑗!)](https://git.io/typing-svg) -->
+
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=FFD4B2&lines=𝐼'𝑚+𝑆𝑢𝑛𝑛𝑦+𝑅𝑎𝑗!)](https://git.io/typing-svg)
 
 <!-- <h3> 𝐶𝑢𝑟𝑟𝑒𝑛𝑡𝑙𝑦 𝑃𝑢𝑟𝑠𝑢𝑖𝑛𝑔 𝐵.𝑇𝑒𝑐ℎ 𝑖𝑛 𝐶𝑜𝑚𝑝𝑢𝑡𝑒𝑟 𝑆𝑐𝑖𝑒𝑛𝑐𝑒 𝑎𝑛𝑑 𝐸𝑛𝑔𝑖𝑛𝑒𝑒𝑟𝑖𝑛𝑔 𝑎𝑛𝑑 𝐼'𝑚 𝑒𝑛𝑗𝑜𝑦𝑖𝑛𝑔 𝑖𝑡.<img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> </h3><br> -->
-<h3> 𝐶𝑢𝑟𝑟𝑒𝑛𝑡𝑙𝑦 𝑤𝑜𝑟𝑘𝑖𝑛𝑔 𝑎𝑡 𝐴𝑐𝑐𝑒𝑛𝑡𝑢𝑟𝑒 𝑆𝑜𝑙𝑢𝑡𝑖𝑜𝑛𝑠 𝑃𝑣𝑡 𝐿𝑡𝑑 𝑎𝑠 𝑎 𝑆𝑜𝑓𝑡𝑤𝑎𝑟𝑒 𝐷𝑒𝑣𝑒𝑙𝑜𝑝𝑒𝑟 𝑎𝑛𝑑 𝐼'𝑚 𝑒𝑛𝑗𝑜𝑦𝑖𝑛𝑔 𝑖𝑡.<img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> </h3><br>
+<h3> 𝑾𝒐𝒓𝒌𝒊𝒏𝒈 𝒂𝒕 𝑨𝒄𝒄𝒆𝒏𝒕𝒖𝒓𝒆 𝒂𝒔 𝒂 𝑭𝒓𝒐𝒏𝒕𝒆𝒏𝒅 𝑫𝒆𝒗𝒆𝒍𝒐𝒑𝒆𝒓 𝒘𝒊𝒕𝒉 𝟑.𝟓+ 𝒚𝒆𝒂𝒓𝒔 𝒐𝒇 𝒆𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒄𝒆, 𝒃𝒖𝒊𝒍𝒅𝒊𝒏𝒈 𝒎𝒐𝒅𝒆𝒓𝒏 𝒘𝒆𝒃 𝒂𝒑𝒑𝒍𝒊𝒄𝒂𝒕𝒊𝒐𝒏𝒔 𝒖𝒔𝒊𝒏𝒈 𝑹𝒆𝒂𝒄𝒕.𝒋𝒔, 𝑵𝒆𝒙𝒕.𝒋𝒔, 𝒂𝒏𝒅 𝑻𝒚𝒑𝒆𝑺𝒄𝒓𝒊𝒑𝒕.<img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"></h3><br>
 
 <img align='right' src="https://media.giphy.com/media/SEiFq3e1S4xyQGzird/giphy.gif" width="400">
 <!-- <img align='right' src="https://media.giphy.com/media/7G9YhMtnt2FQR9Sscd/giphy.gif" width="400"> -->
 
-<!-- 
+<!--
 - 🎓 I'm currently learning - Backend Web Development//fsymbols.com
 - 🤿 I'm looking forward to collaborate on topics related to - DSA , Web Development , Python , Java , C/C++
 - 🐞 Fun Fact -: Code is like humor. When you have to explain it , it's bad -->
-<ul>
-<li>📌 𝐼 𝑙𝑜𝑣𝑒 𝑒𝑥𝑝𝑙𝑜𝑟𝑖𝑛𝑔 𝑛𝑒𝑤 𝑡𝑒𝑐ℎ𝑛𝑜𝑙𝑜𝑔𝑖𝑒𝑠 𝑎𝑛𝑑 𝑙𝑒𝑣𝑒𝑟𝑎𝑔𝑖𝑛𝑔 𝑡ℎ𝑒𝑚 𝑡𝑜 𝑠𝑜𝑙𝑣𝑒 𝑟𝑒𝑎𝑙 𝑤𝑜𝑟𝑙𝑑 𝑝𝑟𝑜𝑏𝑙𝑒𝑚𝑠.</li>
-<li>📌 𝐼 𝑎𝑚 𝑜𝑝𝑒𝑛 𝑡𝑜 𝑙𝑒𝑎𝑟𝑛𝑖𝑛𝑔 𝑎𝑛𝑑 𝑐𝑜𝑛𝑡𝑟𝑖𝑏𝑢𝑡𝑖𝑛𝑔 𝑡𝑜 𝑡ℎ𝑒 𝑐𝑜𝑚𝑚𝑢𝑛𝑖𝑡𝑦 𝑏𝑦 𝑖𝑛𝑛𝑜𝑣𝑎𝑡𝑖𝑛𝑔 𝑎𝑛𝑑 𝑤𝑜𝑟𝑘𝑖𝑛𝑔 ℎ𝑎𝑟𝑑.</li>
-<li>📌 𝐼 𝑎𝑚 𝑝𝑟𝑜𝑓𝑖𝑐𝑖𝑒𝑛𝑡 𝑖𝑛 𝐽𝑎𝑣𝑎, 𝐶/𝐶++ 𝑝𝑟𝑜𝑔𝑟𝑎𝑚𝑚𝑖𝑛𝑔 𝑙𝑎𝑛𝑔𝑢𝑎𝑔𝑒𝑠, 𝑆𝑄𝐿 𝑎𝑛𝑑 ℎ𝑎𝑣𝑒 𝑘𝑛𝑜𝑤𝑙𝑒𝑑𝑔𝑒 𝑜𝑓 𝐷𝑎𝑡𝑎 𝑆𝑡𝑟𝑢𝑐𝑡𝑢𝑟𝑒𝑠 𝑎𝑛𝑑 𝐴𝑙𝑔𝑜𝑟𝑖𝑡ℎ𝑚𝑠 𝑎𝑙𝑜𝑛𝑔 𝑤𝑖𝑡ℎ ℎ𝑎𝑣𝑖𝑛𝑔 ℎ𝑎𝑛𝑑𝑠-𝑜𝑛 𝑒𝑥𝑝𝑒𝑟𝑖𝑒𝑛𝑐𝑒 𝑜𝑛 𝑊𝑒𝑏 𝐷𝑒𝑣𝑒𝑙𝑜𝑝𝑚𝑒𝑛𝑡 𝑡𝑒𝑐ℎ𝑛𝑜𝑙𝑜𝑔𝑖𝑒𝑠 𝑙𝑖𝑘𝑒 𝐻𝑇𝑀𝐿, 𝐶𝑆𝑆, 𝐽𝑎𝑣𝑎𝑆𝑐𝑟𝑖𝑝𝑡, 𝑅𝑒𝑎𝑐𝑡𝑗𝑠 𝑎𝑛𝑑 𝑁𝑜𝑑𝑒𝑗𝑠.</li>
-<li>📌 𝐶𝑢𝑟𝑟𝑒𝑛𝑡𝑙𝑦 𝑙𝑒𝑎𝑟𝑛𝑖𝑛𝑔 𝑎𝑛𝑑 𝑤𝑜𝑟𝑘𝑖𝑛𝑔 𝑜𝑛 𝐹𝑟𝑜𝑛𝑡𝑒𝑛𝑑 𝑡𝑒𝑐ℎ𝑛𝑜𝑙𝑜𝑔𝑖𝑒𝑠 𝑅𝑒𝑎𝑐𝑡 𝐽𝑆 𝑎𝑛𝑑 𝑁𝑒𝑥𝑡 𝐽𝑆.</li>
-</ul>
+<table>
+  <tr>
+    <td align="center">📌</td>
+    <td>𝑩𝒖𝒊𝒍𝒅𝒊𝒏𝒈 𝒔𝒄𝒂𝒍𝒂𝒃𝒍𝒆 𝒂𝒏𝒅 𝒓𝒆𝒔𝒑𝒐𝒏𝒔𝒊𝒗𝒆 𝒘𝒆𝒃 𝒂𝒑𝒑𝒍𝒊𝒄𝒂𝒕𝒊𝒐𝒏𝒔 𝒖𝒔𝒊𝒏𝒈 𝑹𝒆𝒂𝒄𝒕.𝒋𝒔, 𝑵𝒆𝒙𝒕.𝒋𝒔, 𝒂𝒏𝒅 𝑻𝒚𝒑𝒆𝑺𝒄𝒓𝒊𝒑𝒕.</td>
+  </tr>
+  <tr>
+    <td align="center">📌</td>
+    <td>𝑾𝒐𝒓𝒌𝒊𝒏𝒈 𝒘𝒊𝒕𝒉 𝑵𝒐𝒅𝒆.𝒋𝒔, 𝑹𝑬𝑺𝑻 𝑨𝑷𝑰𝒔, 𝒂𝒏𝒅 𝒅𝒂𝒕𝒂𝒃𝒂𝒔𝒆𝒔 𝒕𝒐 𝒃𝒖𝒊𝒍𝒅 𝒇𝒖𝒍𝒍-𝒔𝒕𝒂𝒄𝒌 𝒘𝒆𝒃 𝒔𝒐𝒍𝒖𝒕𝒊𝒐𝒏𝒔.</td>
+  </tr>
+  <tr>
+    <td align="center">📌</td>
+    <td>𝑬𝒏𝒋𝒐𝒚 𝒆𝒙𝒑𝒍𝒐𝒓𝒊𝒏𝒈 𝒎𝒐𝒅𝒆𝒓𝒏 𝒕𝒆𝒄𝒉𝒏𝒐𝒍𝒐𝒈𝒊𝒆𝒔 𝒂𝒏𝒅 𝒊𝒏𝒕𝒆𝒈𝒓𝒂𝒕𝒊𝒏𝒈 𝑨𝑰-𝒑𝒐𝒘𝒆𝒓𝒆𝒅 𝒇𝒆𝒂𝒕𝒖𝒓𝒆𝒔 𝒊𝒏𝒕𝒐 𝒑𝒓𝒂𝒄𝒕𝒊𝒄𝒂𝒍 𝒂𝒑𝒑𝒍𝒊𝒄𝒂𝒕𝒊𝒐𝒏𝒔.</td>
+  </tr>
+  <tr>
+    <td align="center">📌</td>
+    <td>𝑨𝒍𝒘𝒂𝒚𝒔 𝒆𝒂𝒈𝒆𝒓 𝒕𝒐 𝒍𝒆𝒂𝒓𝒏, 𝒔𝒉𝒂𝒓𝒆 𝒌𝒏𝒐𝒘𝒍𝒆𝒅𝒈𝒆, 𝒂𝒏𝒅 𝒄𝒐𝒏𝒏𝒆𝒄𝒕 𝒘𝒊𝒕𝒉 𝒇𝒆𝒍𝒍𝒐𝒘 𝒅𝒆𝒗𝒆𝒍𝒐𝒑𝒆𝒓𝒔.</td>
+  </tr>
+</table>
 
 <!-- https://assets5.lottiefiles.com/packages/lf20_tsdnk8ut.json -->
-(｡◕‿◕｡) I ℎ𝑎𝑣𝑒 𝑎 𝑘𝑛𝑎𝑐𝑘 𝑜𝑓 𝑠𝑜𝑐𝑖𝑎𝑙𝑖𝑧𝑖𝑛𝑔 𝑤𝑖𝑡ℎ 𝑑𝑖𝑓𝑓𝑒𝑟𝑒𝑛𝑡 𝑝𝑒𝑜𝑝𝑙𝑒, 𝑎𝑛𝑑 𝑤𝑖𝑙𝑙 𝑏𝑒 𝑚𝑜𝑟𝑒 𝑡ℎ𝑎𝑛 ℎ𝑎𝑝𝑝𝑦 𝑡𝑜 𝑐𝑜𝑛𝑛𝑒𝑐𝑡 𝑤𝑖𝑡ℎ 𝑦𝑜𝑢 (｡◕‿◕｡)
+
+(｡◕‿◕｡) 𝑰 𝒆𝒏𝒋𝒐𝒚 𝒄𝒐𝒏𝒏𝒆𝒄𝒕𝒊𝒏𝒈 𝒘𝒊𝒕𝒉 𝒅𝒊𝒇𝒇𝒆𝒓𝒆𝒏𝒕 𝒑𝒆𝒐𝒑𝒍𝒆, 𝒔𝒉𝒂𝒓𝒊𝒏𝒈 𝒊𝒅𝒆𝒂𝒔, 𝒂𝒏𝒅 𝒆𝒙𝒑𝒍𝒐𝒓𝒊𝒏𝒈 𝒏𝒆𝒘 𝒐𝒑𝒑𝒐𝒓𝒕𝒖𝒏𝒊𝒕𝒊𝒆𝒔. 𝑭𝒆𝒆𝒍 𝒇𝒓𝒆𝒆 𝒕𝒐 𝒄𝒐𝒏𝒏𝒆𝒄𝒕! (｡◕‿◕｡)
 <br>
+
 <!-- (｡◕‿◕｡) I ℎ𝑎𝑣𝑒 𝑎 𝑘𝑛𝑎𝑐𝑘 𝑜𝑓 𝑠𝑜𝑐𝑖𝑎𝑙𝑖𝑧𝑖𝑛𝑔 𝑤𝑖𝑡ℎ 𝑑𝑖𝑓𝑓𝑒𝑟𝑒𝑛𝑡 𝑝𝑒𝑜𝑝𝑙𝑒, 𝑎𝑛𝑑 𝑤𝑖𝑙𝑙 𝑏𝑒 𝑚𝑜𝑟𝑒 𝑡ℎ𝑎𝑛 ℎ𝑎𝑝𝑝𝑦 𝑡𝑜 𝑐𝑜𝑛𝑛𝑒𝑐𝑡 𝑤𝑖𝑡ℎ 𝑦𝑜𝑢 (｡◕‿◕｡) -->
-  
+
 <img src="https://media.giphy.com/media/7xWWnhbzGtpwEcbYvP/giphy.gif" width="100">
 
 <p align="left">
@@ -42,14 +58,14 @@
 <a href="https://auth.geeksforgeeks.org/user/sunnyraj1333/practice" target="blank"><img align="center" src="https://github.com/SR-Sunny-Raj/SR-Sunny-Raj/assets/61446913/9cf1e1f5-f03a-4c76-941a-5a836fa387d6" alt="@Sunny_Raj_" height="35" width="31" /></a>
   
   
-</br>
-<br> 
-<p>
-    <align="center"> <img src="https://komarev.com/ghpvc/?username=SR-Sunny-Raj&label=Visitors%20&color=0e75b6&style=plastic" alt="SR-Sunny-Raj" />
+</p>
+<br>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SR-Sunny-Raj&label=Visitors%20&color=0e75b6&style=plastic" alt="SR-Sunny-Raj" />
 </p>
 <!-- <img src="https://github.com/KKhushhalR2405/Bio/blob/master/border.gif" width="1100px" height="10px"></h2> -->
 <!-- <img src="https://i.imgur.com/4M7IWwP.gif" width="1100px" height="2px"></h2> -->
-<img src="https://agenda.infn.it/event/20813/images/6201-giphy.gif" style="height:35px; width:1100px;"></h2>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="divider" />
 
 <!-- #### 🛠️ Technologies & Tools :- -->
 <h4> 🛠️ 𝑇𝑒𝑐ℎ𝑛𝑜𝑙𝑜𝑔𝑖𝑒𝑠 & 𝑇𝑜𝑜𝑙𝑠 :- </h4>
@@ -76,7 +92,7 @@
 <br>
 <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/bubbles/512/react.png" alt="react" width="40" height="40"/> </a>
 <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/external-tal-revivo-tritone-tal-revivo/512/external-nodejs-is-an-open-source-cross-platform-javascript-run-time-environment-logo-tritone-tal-revivo.png" alt="nodejs" width="38" height="38"/> </a>
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://adware-technologies.s3.amazonaws.com/uploads/technology/thumbnail/20/express-js.png" alt="express" width="40" height="40"/> </a>
+<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/color/512/express-js.png" alt="express" width="40" height="40"/> </a>
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="38" height="38"/> </a>
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://cdn-icons-png.flaticon.com/512/1199/1199128.png" alt="mysql" width="40" height="40"/> </a>
 <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/external-tal-revivo-tritone-tal-revivo/512/external-mongodb-a-cross-platform-document-oriented-database-program-logo-tritone-tal-revivo.png" alt="mongodb" width="38" height="38"/> </a>
@@ -103,7 +119,7 @@
 </a></p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SR-Sunny-Raj&theme=dracula&area=true&hide_border=true">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SR-Sunny-Raj&theme=dracula&area=true&hide_border=true" alt="Sunny's GitHub Activity Graph" />
 </p>
 
 <!-- <p align="center">
@@ -119,7 +135,7 @@
 </p> -->
 
 <!-- [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=SR-Sunny-Raj&repo=Hacktoberfest2022-for-everyone&show_owner=true&theme=gruvbox_light)](https://github.com/SR-Sunny-Raj/Hacktoberfest2022-for-everyone) -->
-  
+
 <!-- #### 🔰 Support :- -->
 <h4> 🔰 𝑆𝑢𝑝𝑝𝑜𝑟𝑡 :-</h4>
 <p float="left">
