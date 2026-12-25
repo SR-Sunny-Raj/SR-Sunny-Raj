@@ -53,7 +53,7 @@
 </p>
 <!-- <img src="https://github.com/KKhushhalR2405/Bio/blob/master/border.gif" width="1100px" height="10px"></h2> -->
 <!-- <img src="https://i.imgur.com/4M7IWwP.gif" width="1100px" height="2px"></h2> -->
-<img src="./assets/divider.svg" width="100%" alt="divider" />
+<img src="./assets/divider.svg" width="100%" height="2" alt="divider" />
 
 <!-- #### 🛠️ Technologies & Tools :- -->
 <h4> 🛠️ 𝑇𝑒𝑐ℎ𝑛𝑜𝑙𝑜𝑔𝑖𝑒𝑠 & 𝑇𝑜𝑜𝑙𝑠 :- </h4>
