@@ -1,13 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 2" width="1100" height="2" preserveAspectRatio="none">
   <defs>
-    <linearGradient id="warm-rainbow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1100" y2="0" spreadMethod="repeat">
+    <linearGradient id="warm-rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FF2E00" />
-      <stop offset="25%" stop-color="#FF7A00" />
-      <stop offset="50%" stop-color="#FFD600" />
-      <stop offset="75%" stop-color="#FF7A00" />
+      <stop offset="12.5%" stop-color="#FF7A00" />
+      <stop offset="25%" stop-color="#FFD600" />
+      <stop offset="37.5%" stop-color="#FF7A00" />
+      <stop offset="50%" stop-color="#FF2E00" />
+      <stop offset="62.5%" stop-color="#FF7A00" />
+      <stop offset="75%" stop-color="#FFD600" />
+      <stop offset="87.5%" stop-color="#FF7A00" />
       <stop offset="100%" stop-color="#FF2E00" />
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1100 0" dur="3.5s" repeatCount="indefinite" />
     </linearGradient>
   </defs>
-  <rect x="0" y="0" width="1100" height="2" rx="1" ry="1" fill="url(#warm-rainbow)" />
+  <rect x="0" y="0" width="2200" height="2" fill="url(#warm-rainbow)">
+    <animateTransform attributeName="transform" type="translate" from="-1100 0" to="0 0" dur="3s" repeatCount="indefinite" />
+  </rect>
 </svg>
